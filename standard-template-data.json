@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.1.0",
-    "generatedAt": "2026-12-08T05:23:48.029664848Z",
+    "version": "1.2.0",
+    "generatedAt": "2026-12-11T08:10:25.228930459Z",
     "templateType": "trip_pet",
     "propertyId": "9b013b85-d01d-4ef2-be4a-52fb15fbc4c0",
     "homepageId": "01a2540a-341d-76b5-aa77-51678f171d84"
@@ -295,9 +295,17 @@
             "blockId": null
           },
           {
+            "id": "01a25425-b3a6-7433-ab3d-72f0c4659f59",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3a4a277e-149e-48e1-bb28-8018ae7509b6/main/1796708086324-rl92turtla.webp",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
             "id": "01a2540f-a9df-7db9-bfa1-4cacde01b7cb",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3a4a277e-149e-48e1-bb28-8018ae7509b6/main/1796706641801-ihf3lqnzfs.webp",
-            "sortOrder": 5,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -305,7 +313,7 @@
           {
             "id": "01a2540f-a9df-7225-a106-a0ca2edb148a",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3a4a277e-149e-48e1-bb28-8018ae7509b6/main/1796706641801-k6gs822t2j.webp",
-            "sortOrder": 6,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -313,7 +321,7 @@
           {
             "id": "01a2540f-a9c3-7a26-9bcd-5849880fa4dc",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3a4a277e-149e-48e1-bb28-8018ae7509b6/main/1796706641829-4lynx3sr3r.webp",
-            "sortOrder": 7,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -321,7 +329,7 @@
           {
             "id": "01a2540f-aeff-7aa3-a55e-98b5682dee52",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3a4a277e-149e-48e1-bb28-8018ae7509b6/main/1796706641802-fe6w4s8dn2.webp",
-            "sortOrder": 8,
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -329,7 +337,7 @@
           {
             "id": "01a2540f-a9e0-760b-a3eb-cc0c0df5ce3d",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3a4a277e-149e-48e1-bb28-8018ae7509b6/main/1796706641822-yd31dlx7ic.webp",
-            "sortOrder": 9,
+            "sortOrder": 10,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -337,7 +345,7 @@
           {
             "id": "01a2540f-af49-727d-b990-66e1c915d735",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3a4a277e-149e-48e1-bb28-8018ae7509b6/main/1796706641823-trd24hg530.webp",
-            "sortOrder": 10,
+            "sortOrder": 11,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -345,7 +353,7 @@
           {
             "id": "01a2540f-a9e3-7d47-b555-b708286f7014",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3a4a277e-149e-48e1-bb28-8018ae7509b6/main/1796706641831-xio39wa5p4.webp",
-            "sortOrder": 11,
+            "sortOrder": 12,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -353,7 +361,7 @@
           {
             "id": "01a2540f-aecd-703a-bcaa-515d89c3e0ab",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3a4a277e-149e-48e1-bb28-8018ae7509b6/main/1796706641834-1t5n9rvk4v.webp",
-            "sortOrder": 12,
+            "sortOrder": 13,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -3340,6 +3348,22 @@
                     "description": "",
                     "isSelected": true,
                     "blockId": "24995c56-1b8f-45d7-810a-0b0f58dc1e65"
+                  },
+                  {
+                    "id": "01a26427-3687-7e90-babc-9ae620ed08a9",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2540a-341d-76b5-aa77-51678f171d84/landing_logo/1796976620644-oehfleljei.png",
+                    "sortOrder": 4,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": "7a9fa3c3-6cec-419d-8586-20e00aa97bbe"
+                  },
+                  {
+                    "id": "01a26427-37de-78b5-84b9-e021dd0e3df2",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2540a-341d-76b5-aa77-51678f171d84/landing_logo/1796976620654-gpsyl7pewo.png",
+                    "sortOrder": 5,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": "7a9fa3c3-6cec-419d-8586-20e00aa97bbe"
                   }
                 ]
               },
@@ -3350,7 +3374,7 @@
                     {
                       "id": "01a2541a-7558-77c5-868c-7162987362ef",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2540a-341d-76b5-aa77-51678f171d84/landing_background/1796707349503-c4k207sfx2.webp",
-                      "sortOrder": 3,
+                      "sortOrder": 0,
                       "description": "",
                       "isSelected": true,
                       "blockId": "9366a69f-f2d7-457c-a1a6-6cf38b5c71db"
@@ -3362,18 +3386,18 @@
                 },
                 {
                   "order": 2,
-                  "domain": "xn--oy2b1b370a93e69q.kr",
+                  "domain": "santamariaps.kr",
                   "images": [
                     {
-                      "id": "01a2541a-7515-7862-a10b-fa0992bfb8fc",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2540a-341d-76b5-aa77-51678f171d84/landing_background/1796707349475-wbtyqz1mih.webp",
+                      "id": "01a26427-38fe-786f-9320-16f1ba469bfb",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2540a-341d-76b5-aa77-51678f171d84/landing_background/1796976620654-1fun53e7sh.jpg",
                       "sortOrder": 2,
                       "description": "",
                       "isSelected": true,
-                      "blockId": "24995c56-1b8f-45d7-810a-0b0f58dc1e65"
+                      "blockId": "7a9fa3c3-6cec-419d-8586-20e00aa97bbe"
                     }
                   ],
-                  "blockId": "24995c56-1b8f-45d7-810a-0b0f58dc1e65",
+                  "blockId": "7a9fa3c3-6cec-419d-8586-20e00aa97bbe",
                   "propertyId": "b321bf8b-c190-46f4-b930-7ae84a82b612",
                   "propertyName": "가평 산타마리아 애견동반 독채 펜션"
                 }
