@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.3.0",
-    "generatedAt": "2026-12-11T08:11:22.744893417Z",
+    "version": "1.4.0",
+    "generatedAt": "2026-12-18T03:26:52.253689900Z",
     "templateType": "trip_pet",
     "propertyId": "9b013b85-d01d-4ef2-be4a-52fb15fbc4c0",
     "homepageId": "01a2540a-341d-76b5-aa77-51678f171d84"
@@ -117,44 +117,11 @@
         ]
       },
       {
-        "id": "65268e52-4fa3-4cbb-844a-761c1789a44f",
-        "name": "애견동반",
-        "description": "",
-        "usageGuide": "- 제한 견종: 중형견종, 대형견종, 중.대형견종믹스 및 공격성이심하거나 짖음이 심한 견(사전확인필수)\n- 제한 무게:10kg미만\n- 제한 마릿수: 최대인원2~4인객실 2마리까지, 최대인원6인객실 3마리까지\n- 애견입실료: 기본1견 1만5천원+마리당5천원(1박기준/현장결제)\n- 제공사항: 1견당 배변패드2장, 배변봉투2장\n※ 애견타월 개별 지참(객실용타월애견사용불가)\n※ 실내 매너밸트 착용 필수(배변배뇨로침구류오염시세탁비청구)\n※ 바베큐장 동반 가능, 애견 전용 수영장 이용\n※ 공용공간 오프리쉬 불가(가든&펫그라운드오프리쉬가능)\n※ 반려묘 동반불가",
-        "displayOrder": 1,
-        "images": [
-          {
-            "id": "01a2540a-20c5-71b0-af9e-6e79a3753b33",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/65268e52-4fa3-4cbb-844a-761c1789a44f/main/1796706278708-vrjk9guacc.jpg",
-            "sortOrder": 0,
-            "description": "@special_gallery:0 @special_card:0",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2540a-2166-7b2f-aae0-fd775268b445",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/65268e52-4fa3-4cbb-844a-761c1789a44f/main/1796706278905-1t8ts28p11.jpg",
-            "sortOrder": 1,
-            "description": "@special_gallery:1",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2540a-21e2-7e2d-aeee-48b2ea8687ae",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/65268e52-4fa3-4cbb-844a-761c1789a44f/main/1796706279032-7rshysgf2p.jpg",
-            "sortOrder": 2,
-            "description": "@special_gallery:2",
-            "isSelected": true,
-            "blockId": null
-          }
-        ]
-      },
-      {
         "id": "7b6b1061-7bfe-4380-8f83-efbecace3974",
         "name": "개별바베큐",
         "description": "",
         "usageGuide": "- 바베큐 형태: 가스그릴 \n- 이용 객실: 전 객실 (개별 테라스, 냉/난방 완비) \n- 제공 구성: 웨버 가스 그릴+ 바베큐장 내 냉난방기 + 집기류는 객실 내 구비 \n- 이용 장소: 객실이랑 붙어있는 형태 \n- 이용 요금: 30,000원 / 기본 가스 1개 제공 (약 2~3시간 사용) (1박기준/현장결제) \n※ 가스 추가로 필요할 경우 별도 구매 (5,000원) \n※ 연박 이용 시 최초 1회 이용료 외 추가 비용 없이 필요 시 가스 추가 구매 후 이용 가능 \n- 준비 소요시간: 셀프 이용 \n- 이용 시간:17:00 ~ 23:00 \n- 신청 시간: 입실 후~ \n※ 셀프 이용 \n※ 계절/날씨에 따라 전기그릴로 대체될 수 있습니다. \n※ 동계/우천/강풍 시 이용가능 \n※ 그릴 사용 없이 바베큐장만 이용하실 경우, 15,000원의 장소 이용료가 부과됩니다. (개별화기류사용불가)",
-        "displayOrder": 2,
+        "displayOrder": 1,
         "images": [
           {
             "id": "01a2540f-a71a-7aa9-ad8d-68565657f571",
@@ -211,7 +178,7 @@
         "name": "불멍",
         "description": "",
         "usageGuide": "- 이용 시간: 19:30 ~ 21:00\n- 이용 요금: 무료\n- 이용 장소: 펫그라운드\n- 개인용품지참가능:불가 (오로라가루 정도는 가능)\n- 외부장작반입가능:불가\n※ 매주 주말만 운영",
-        "displayOrder": 3,
+        "displayOrder": 2,
         "images": [
           {
             "id": "01a2540a-236c-7161-919f-f0f02d719eeb",
@@ -248,11 +215,166 @@
         ]
       },
       {
+        "id": "65268e52-4fa3-4cbb-844a-761c1789a44f",
+        "name": "애견동반",
+        "description": "",
+        "usageGuide": "- 제한 견종: 중형견종, 대형견종, 중.대형견종믹스 및 공격성이심하거나 짖음이 심한 견(사전확인필수)\n- 제한 무게:10kg미만\n- 제한 마릿수: 최대인원2~4인객실 2마리까지, 최대인원6인객실 3마리까지\n- 애견입실료: 기본1견 1만5천원+마리당5천원(1박기준/현장결제)\n- 제공사항: 1견당 배변패드2장, 배변봉투2장\n※ 애견타월 개별 지참(객실용타월애견사용불가)\n※ 실내 매너밸트 착용 필수(배변배뇨로침구류오염시세탁비청구)\n※ 바베큐장 동반 가능, 애견 전용 수영장 이용\n※ 공용공간 오프리쉬 불가(가든&펫그라운드오프리쉬가능)\n※ 반려묘 동반불가",
+        "displayOrder": 3,
+        "images": [
+          {
+            "id": "01a2540a-20c5-71b0-af9e-6e79a3753b33",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/65268e52-4fa3-4cbb-844a-761c1789a44f/main/1796706278708-vrjk9guacc.jpg",
+            "sortOrder": 0,
+            "description": "@special_gallery:0 @special_card:0",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2872d-41cc-7f2e-b7a5-7ed5a38a0356",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/65268e52-4fa3-4cbb-844a-761c1789a44f/main/1797564219339-ceihtf14c9.webp",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2872d-410d-7b81-8d08-a8cc9100d6c1",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/65268e52-4fa3-4cbb-844a-761c1789a44f/main/1797564219343-b5u154jv3c.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2872d-41cc-7cc4-a72e-8178213ea5fa",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/65268e52-4fa3-4cbb-844a-761c1789a44f/main/1797564219347-1mm5jjsev2.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2872d-4139-71a6-94e9-aea52dd8f377",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/65268e52-4fa3-4cbb-844a-761c1789a44f/main/1797564219340-coiof0n9h1.webp",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a2872a-7e53-7154-a1b5-4d0573100e25",
+        "name": "개별 펫 플레이그라운드",
+        "description": "반려견만을 위한 개별 플레이그라운드가 준비되어 있어,\n안전하고 자유롭게 뛰어놀 수 있습니다.",
+        "usageGuide": "",
+        "displayOrder": 4,
+        "images": [
+          {
+            "id": "01a2872a-8fe5-7dae-8f7e-ed3a6394158b",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2872a-7e53-7154-a1b5-4d0573100e25/main/1797564042903-e4bw50oiar.webp",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2872a-9009-7a61-b3f8-614401f71af4",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2872a-7e53-7154-a1b5-4d0573100e25/main/1797564042904-zcfqemjpu3.webp",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2872a-910d-78e0-a39e-0abbbe86f45a",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2872a-7e53-7154-a1b5-4d0573100e25/main/1797564042903-6nb6ji5frm.webp",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2872a-9064-79a7-b91d-d69b27bda9d5",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2872a-7e53-7154-a1b5-4d0573100e25/main/1797564042910-x50j13k1vx.webp",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2872a-9106-75f8-bf9e-c67452da64dd",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2872a-7e53-7154-a1b5-4d0573100e25/main/1797564042910-z5wb44re3z.webp",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2872a-90f2-7de5-b101-c125b5fed29f",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2872a-7e53-7154-a1b5-4d0573100e25/main/1797564042911-o8gqhho5t5.webp",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a28724-291d-7da9-8f0a-8e13285e8c8e",
+        "name": "미용실",
+        "description": "여행 중에도 반려견을 위한\n세심한 케어 서비스를 경험해보세요.",
+        "usageGuide": "",
+        "displayOrder": 5,
+        "images": [
+          {
+            "id": "01a28727-0a67-73e5-a700-ff8d97576d52",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a28724-291d-7da9-8f0a-8e13285e8c8e/main/1797563812107-azv30qqz8r.webp",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a28727-0bf4-7c73-8771-8fad17e5f6f5",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a28724-291d-7da9-8f0a-8e13285e8c8e/main/1797563812108-c6nnhswmov.webp",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a28727-0a94-707d-bb40-401085e0bce8",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a28724-291d-7da9-8f0a-8e13285e8c8e/main/1797563812107-xeff269unb.webp",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a28727-0bf6-76ff-9521-9df10bd9d4dd",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a28724-291d-7da9-8f0a-8e13285e8c8e/main/1797563812110-p4xm8bxkp0.webp",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a28727-0b1e-7a9d-a565-4f557978679c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a28724-291d-7da9-8f0a-8e13285e8c8e/main/1797563812131-09d7ayo6ni.webp",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
         "id": "3a4a277e-149e-48e1-bb28-8018ae7509b6",
         "name": "부대시설",
         "description": "",
         "usageGuide": "[워터 플레이그라운드]\n- 운영 기간: 25.06.20~ / 기온에 따라 변동될 수 있습니다.\n- 이용 요금: 무료\n- 이용 시간: 11:00~19:00\n- 이용 복장: 수영복, 래시가드 (수영모 착용 필수)\n※ 외부 음식물 반입 및 취식 불가\n※ 반려견을 풀어두거나 입수 불가\n※ 타올 개별 지참 및 객실용 타올 외부 반출 불가\n\n[펫 스위밍 풀]\n- 운영 기간: 6월10일~ 10월31일 / 기온에 따라 변동될 수 있습니다.\n- 이용 객실: 전 객실\n- 수영장 크기: 4.5m x 2.5m x 0.7m\n※ 보호자 동반 관찰 필수\n\n[가든&펫그라운드]\n- 반려견 오프리쉬 가능(단,10kg미만소형견종)\n- 노키즈존(영유아입장불가)\n- 운영시간:사계절(10시~22시)\n- 입장제한:중형견종, 대형견종 및 중대형견종믹스, 입질이 심하거나 공격성이 심한 애견 및 관리자가 위험하다고 판단되는 애견\n※ 제한견종에 대한 자세한 사항은 현장 공지사항 확인",
-        "displayOrder": 4,
+        "displayOrder": 6,
         "images": [
           {
             "id": "01a2540f-a9e5-778b-ad03-78f1865e0601",
@@ -373,7 +495,7 @@
         "name": "편의 및 주변 시설",
         "description": "",
         "usageGuide": "- 와이파이 보유\n- 넷플릭스 보유 여부:가능(개인계정 필요)\n- 넷플릭스 외 OTT 보유 여부: 미보유\n- 넷플릭스 개인 계정 필요 여부: 개인계정\n- 엘리베이터 보유 여부: 없음\n\n- 매점 \n※ 운영 시간: 10:00~21:00\n※ 판매품목 : 음료, 스넥, 가공식품, 공산품, 용품렌탈",
-        "displayOrder": 5,
+        "displayOrder": 7,
         "images": [
           {
             "id": "01a2540a-24eb-75a1-9c57-b658e6044060",
